@@ -1,3 +1,3 @@
 # proton-ge-custom notes
 
-- [[INFINITAS WinHTTP timeout patch]] — Windows 11で観測したWinHTTP timeout contract、Wine実装、テスト、および再ビルド手順
+- [[INFINITAS WinHTTP timeout patch]] — the Windows 11 timeout contract, Wine implementation, regression tests, and INFINITAS runtime validation
